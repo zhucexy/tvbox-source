@@ -687,7 +687,7 @@
       "key": "aiyifan_api",
       "name": "🌏 爱壹帆 (海外)",
       "type": 3,
-      "api": "https://zoe.im/tvbox/sites/aiyifan/spider.js?v=f5a26a1a&t=1796934254030",
+      "api": "https://zoe.im/tvbox/sites/aiyifan/spider.js?v=f5a26a1a&t=1797024707643",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -713,7 +713,7 @@
       "key": "ddys",
       "name": "🎞 低端影视",
       "type": 3,
-      "api": "https://zoe.im/tvbox/sites/ddys/spider.js?v=6e848abf&t=1796934254031",
+      "api": "https://zoe.im/tvbox/sites/ddys/spider.js?v=6e848abf&t=1797024707644",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
@@ -3956,7 +3956,7 @@
       "url": "https://jx.77flv.cc/?url="
     }
   ],
-  "last_updated": "2026-12-11T08:53:30.280583+00:00",
+  "last_updated": "2026-12-12T05:06:15.895520+00:00",
   "upstream_count": 28,
   "source_count": 381
 }
